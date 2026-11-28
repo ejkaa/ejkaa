@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @ejkaa
 - 👀 I’m interested in sports, languages and music
-- 🌱 I’m currently learning javascript and react
-- 💞️ I’m a ServiceNow developer
+- 📖 I study Informatics at TUKE
+- 🌱 I’m a ServiceNow developer
+- 💞️ My favorite programming languages are javascript and python
 - 📫 How to reach me? @ejkaa_ on Instagram
-- ⚡ Fun fact: I do mountain climbing from 10 y.o.
+- ⚡ Fun fact: I do mountain climbing from 10 y.o. I'm a climbing instructor as a hobby
